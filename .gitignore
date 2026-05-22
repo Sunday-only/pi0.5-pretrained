@@ -1,0 +1,47 @@
+# Claude Code
+.claude/
+
+# 训练输出和模型权重（太大，不上传 GitHub）
+Evo-RL/outputs/
+Evo-RL/pi05_base/
+Evo-RL/pi05_base_migrated/
+
+# Evo-RL 自身的 git 目录（代码直接纳入外层仓库管理）
+Evo-RL/.git/
+
+# 本地数据集（通过 HuggingFace Hub 共享，不纳入 git）
+dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+*.conda/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# WandB
+wandb/
+
+# 临时文件
+*.tmp
+*.log
